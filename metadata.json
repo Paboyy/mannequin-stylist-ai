@@ -1,0 +1,7 @@
+{
+  "name": "Mannequin Stylist AI",
+  "description": "An AI-powered tool that allows users to visualize head-worn items like hats, masks, and jewelry on a professional mannequin head while maintaining the original background and mannequin details.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
